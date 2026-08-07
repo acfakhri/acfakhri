@@ -32,7 +32,7 @@
         </p>
         <ul>
             <li>🌱 <b>I’m currently learning</b>: Computer Science and Software Engineering.</li>
-            <li>🎯 <b>I’m currently focusing on</b>: <a href="https://ahmedfathydev.github.io/Problem-Solving/">Problem-Solving</a>, ⭐️ star the projects if you like it 🤩.</li>
+            <li>🎯 <b>I’m currently focusing on</b>: Problem-Solving, ⭐️ star the projects if you like it 🤩.</li>
             <li>🤔 <b>I’m currently open for</b>: A new job opportunity, <a href="https://my-portfolio-one-amber-45.vercel.app/">LINK TO MY PORTFOLIO</a>.</li>
             <li>💬 <b>Ask me about anything</b>: <a href="https://github.com/acfakhri/acfakhri/issues">Here</a>.</li>
             <li>📫 <b>How to reach me</b>: Catch and follow me from the above links 👆, in addition to follow me here.</li>
