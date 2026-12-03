@@ -117,7 +117,6 @@
   
   ## 📈 &nbsp;My Contribution Stats
   <a href= "https://github-readme-activity-graph.vercel.app/graph?username=acfakhri&bg_color=011627&color=79d3c3&line=c792ea&point=ffeb95&area=true&hide_border=false" align="center">
-    [![acfakhri's GitHub activity graph]
     <img align= "center" alt="acfakhri"  src="https://github-readme-activity-graph.ashutosh-dwivedi0710.workers.dev/graph?username=acfakhri&theme=github&area=true&hide_border=true)](https://github.com/ashutosh00710/github-readme-activity-graph" >
   </a>
 
