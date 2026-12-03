@@ -127,7 +127,7 @@
   
   ## 🏆 &nbsp; Git Profile Trophies
  <a href="https://github.com/ryo-ma/github-profile-trophy">
-  <img src="https://github-profile-trophy.vercel.app/?username=acfakhri&theme=dark" alt="acfakhri" />
+  <img src="(https://github-profile-trophy.vercel.app/?username=acfakhri&theme=aura)" alt="acfakhri" />
  </a>
 </div>
 
